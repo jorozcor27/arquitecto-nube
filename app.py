@@ -39,7 +39,7 @@ def probar_conexion():
 
 with gr.Blocks(title="Arquitecto en la nube") as demo:
     gr.Markdown("# 🏗️ Arquitecto en la nube\n"
-                "                "Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás · App de Johan Orozco, Luis Maturana y Yuri Garcia")")
+                "Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás · App de Johan Orozco, Luis Maturana y Yuri Garcia"
     diseno_actual = gr.State(None)     # arquitectura diseñada más reciente de esta persona (la usa el chat)
 
     with gr.Tabs():
