@@ -1,7 +1,7 @@
 """
 
 
- Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás · App de Johan Orozco, Luis Maturana y Yuri Garcia
+ Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás.App de Johan Orozco, Luis Maturana y Yuri Garcia
 
 Pestañas: Inicio, Diseñar, Plantillas, Revisar y Preguntar.
 Los servicios están en arquitecto.py; el catálogo, en catalogo.py; las reglas fijas, en reglas.py;
